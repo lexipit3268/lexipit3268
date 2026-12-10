@@ -10,24 +10,16 @@
   </a>
 </div>
 
-<!-- Section Break -->
-<div align="center">
-  <img src="https://www.gitskins.com/api/readme-reference/divider?username=lexipit3268&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" />
-</div>
-
 <!-- Contact -->
 <div align="left">
-  <img src="./assets/images/title-contact.svg" alt="Contact" />
+  <img src="./assets/images/title-contact.svg?v=3" alt="Contact" />
 </div>
 
-- ✉️ Email: nguyenphuocloc3268@gmail.com
-- 📞 Phone: 0335434891
-- 📍 Location: Can Tho, Vietnam
+✉️ Email: nguyenphuocloc3268@gmail.com
+📞 Phone: 0335434891
+📍 Location: Can Tho, Vietnam
 
 <div align="left">
-  <a href="https://github.com/lexipit3268" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-lexipit3268-0A3678?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
   <a href="https://www.linkedin.com/in/nguyenloc3268/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-nguyenloc3268-0284C7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -39,14 +31,9 @@
   </a>
 </div>
 
-<!-- Section Break -->
-<div align="center">
-  <img src="https://www.gitskins.com/api/readme-reference/divider?username=lexipit3268&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" />
-</div>
-
 <!-- About Me -->
 <div align="left">
-  <img src="./assets/images/title-about.svg" alt="About Me" />
+  <img src="./assets/images/title-about.svg?v=3" alt="About Me" />
 </div>
 
 <p align="left">
@@ -58,50 +45,40 @@
 - Core Expertise: Responsive UI/UX engineering, RESTful API design, JWT/OAuth authentication and RBAC, real-time WebSocket systems, and database architecture
 - Architecture & Practices: Clean Architecture, SOLID, MVC, MVVM, OOP, and CI/CD deployments on Cloudflare Pages, Vercel, Render, and Docker
 
-<!-- Section Break -->
-<div align="center">
-  <img src="https://www.gitskins.com/api/readme-reference/divider?username=lexipit3268&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" />
-</div>
-
 <!-- Tech Stack -->
 <div align="left">
-  <img src="./assets/images/title-techstack.svg" alt="Tech Stack" />
+  <img src="./assets/images/title-techstack.svg?v=3" alt="Tech Stack" />
 </div>
 
 <div align="left">
-  <img src="./assets/images/stack-frontend.svg" alt="Frontend & Mobile" /><br />
+  <img src="./assets/images/stack-frontend.svg?v=2" alt="Frontend & Mobile" /><br />
   <img src="https://skillicons.dev/icons?i=react,vue,ts,js,tailwind,vite,pinia&theme=dark" alt="Frontend & Mobile Icons" />
 </div>
 
 <br />
 
 <div align="left">
-  <img src="./assets/images/stack-backend.svg" alt="Backend & API" /><br />
+  <img src="./assets/images/stack-backend.svg?v=2" alt="Backend & API" /><br />
   <img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,cs&theme=dark" alt="Backend & API Icons" />
 </div>
 
 <br />
 
 <div align="left">
-  <img src="./assets/images/stack-database.svg" alt="Database & BaaS" /><br />
+  <img src="./assets/images/stack-database.svg?v=2" alt="Database & BaaS" /><br />
   <img src="https://skillicons.dev/icons?i=postgres,mongodb,firebase&theme=dark" alt="Database & BaaS Icons" />
 </div>
 
 <br />
 
 <div align="left">
-  <img src="./assets/images/stack-tools.svg" alt="DevOps, Cloud & Tools" /><br />
+  <img src="./assets/images/stack-tools.svg?v=2" alt="DevOps, Cloud & Tools" /><br />
   <img src="https://skillicons.dev/icons?i=docker,git,github,cloudflare,vercel,postman,figma&theme=dark" alt="DevOps, Cloud & Tools Icons" />
-</div>
-
-<!-- Section Break -->
-<div align="center">
-  <img src="https://www.gitskins.com/api/readme-reference/divider?username=lexipit3268&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" />
 </div>
 
 <!-- Projects -->
 <div align="left">
-  <img src="./assets/images/title-projects.svg" alt="Featured Projects" />
+  <img src="./assets/images/title-projects.svg?v=3" alt="Featured Projects" />
 </div>
 
 | Project             | Description                                                                            | Tech Stack                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            | Links                                                                                                                    |
@@ -118,14 +95,9 @@
   </a>
 </p>
 
-<!-- Section Break -->
-<div align="center">
-  <img src="https://www.gitskins.com/api/readme-reference/divider?username=lexipit3268&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" />
-</div>
-
 <!-- Activity -->
 <div align="left">
-  <img src="./assets/images/title-activity.svg" alt="GitHub Activity" />
+  <img src="./assets/images/title-activity.svg?v=3" alt="GitHub Activity" />
 </div>
 
 <div align="center">
