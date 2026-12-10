@@ -126,19 +126,13 @@
 <br />
 
 <div align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=lexipit3268&theme=neon" width="100%" alt="Contribution Activity" />
-</div>
-
-<br />
-
-<div align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=lexipit3268&theme=neon" width="100%" alt="Top Languages" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/lexipit3268/lexipit3268/city-output/contribution-city.svg" width="100%" alt="Contribution City" />
+  <img src="https://raw.githubusercontent.com/lexipit3268/lexipit3268/city-output/contribution-city.svg" width="100%" alt="Contribution" />
 </div>
 
 <br />

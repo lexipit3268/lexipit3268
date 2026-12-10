@@ -81,69 +81,66 @@ function getTier(count) {
   return 4;
 }
 
-const dx = 10.5;
-const dy = 5.25;
-const originX = 365;
-const originY = 72;
+function makeFaces(cx, cy, h, dx, dy) {
+  const ty = cy - h;
+  const top = `${cx.toFixed(1)},${(ty - dy).toFixed(1)} ${(cx + dx).toFixed(1)},${ty.toFixed(1)} ${cx.toFixed(1)},${(ty + dy).toFixed(1)} ${(cx - dx).toFixed(1)},${ty.toFixed(1)}`;
+  const left = `${(cx - dx).toFixed(1)},${ty.toFixed(1)} ${cx.toFixed(1)},${(ty + dy).toFixed(1)} ${cx.toFixed(1)},${(cy + dy).toFixed(1)} ${(cx - dx).toFixed(1)},${cy.toFixed(1)}`;
+  const right = `${cx.toFixed(1)},${(ty + dy).toFixed(1)} ${(cx + dx).toFixed(1)},${ty.toFixed(1)} ${(cx + dx).toFixed(1)},${cy.toFixed(1)} ${cx.toFixed(1)},${(cy + dy).toFixed(1)}`;
+  return { top, left, right };
+}
+
+const dx = 10;
+const dy = 5;
+const originX = 310;
+const originY = 368;
 
 const buildings = [];
 
-for (let w = 0; w < weeks.length; w++) {
+// Draw back-to-front for bottom-left (w=0) to top-right (w=52) orientation
+for (let w = weeks.length - 1; w >= 0; w--) {
   const days = weeks[w].contributionDays || [];
   for (let d = 0; d < days.length; d++) {
     const count = days[d].contributionCount || 0;
     const tier = getTier(count);
     const colors = PALETTE[tier];
 
-    const h = count === 0 ? 4 : Math.round(8 + Math.pow(count / maxCount, 0.75) * 76);
-    const cx = originX + (w - d) * dx;
-    const cy = originY + (w + d) * dy;
-    const ty = cy - h;
+    const h = count === 0 ? 4 : Math.round(8 + Math.pow(count / maxCount, 0.75) * 66);
+    const cx = originX + (w + d) * dx;
+    const cy = originY + (d - w) * dy;
 
-    const topFace = `${(cx).toFixed(1)},${(ty - dy).toFixed(1)} ${(cx + dx).toFixed(1)},${(ty).toFixed(1)} ${(cx).toFixed(1)},${(ty + dy).toFixed(1)} ${(cx - dx).toFixed(1)},${(ty).toFixed(1)}`;
-    const leftFace = `${(cx - dx).toFixed(1)},${(ty).toFixed(1)} ${(cx).toFixed(1)},${(ty + dy).toFixed(1)} ${(cx).toFixed(1)},${(cy + dy).toFixed(1)} ${(cx - dx).toFixed(1)},${(cy).toFixed(1)}`;
-    const rightFace = `${(cx).toFixed(1)},${(ty + dy).toFixed(1)} ${(cx + dx).toFixed(1)},${(ty).toFixed(1)} ${(cx + dx).toFixed(1)},${(cy).toFixed(1)} ${(cx).toFixed(1)},${(cy + dy).toFixed(1)}`;
+    const full = makeFaces(cx, cy, h, dx, dy);
 
-    const isPeak = tier >= 3;
-    const delayMs = Math.min(1800, w * 28 + d * 35);
-    const animClass = isPeak ? "col peak" : "col";
+    if (count === 0) {
+      buildings.push(
+        `<g>` +
+          `<polygon points="${full.left}" fill="${colors.left}" />` +
+          `<polygon points="${full.right}" fill="${colors.right}" />` +
+          `<polygon points="${full.top}" fill="${colors.top}" />` +
+        `</g>`
+      );
+    } else {
+      const flat = makeFaces(cx, cy, 2, dx, dy);
+      const delaySec = ((w * 28 + d * 20) / 1000).toFixed(2);
+      const animAttrs = `attributeName="points" dur="7s" begin="${delaySec}s" repeatCount="indefinite" keyTimes="0;0.18;0.82;1" calcMode="spline" keySplines="0.22 1 0.36 1; 0 0 1 1; 0.4 0 0.2 1"`;
 
-    buildings.push(
-      `<g class="${animClass}" style="animation-delay:${delayMs}ms">` +
-        `<polygon points="${leftFace}" fill="${colors.left}" />` +
-        `<polygon points="${rightFace}" fill="${colors.right}" />` +
-        `<polygon points="${topFace}" fill="${colors.top}" />` +
-      `</g>`
-    );
+      buildings.push(
+        `<g>` +
+          `<polygon points="${full.left}" fill="${colors.left}">` +
+            `<animate ${animAttrs} values="${flat.left};${full.left};${full.left};${flat.left}" />` +
+          `</polygon>` +
+          `<polygon points="${full.right}" fill="${colors.right}">` +
+            `<animate ${animAttrs} values="${flat.right};${full.right};${full.right};${flat.right}" />` +
+          `</polygon>` +
+          `<polygon points="${full.top}" fill="${colors.top}">` +
+            `<animate ${animAttrs} values="${flat.top};${full.top};${full.top};${flat.top}" />` +
+          `</polygon>` +
+        `</g>`
+      );
+    }
   }
 }
 
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="100%" height="100%" role="img" aria-label="Contribution City for ${username}">
-  <style>
-    .col {
-      transform-box: fill-box;
-      transform-origin: bottom center;
-      animation: colRise 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
-    }
-    .peak {
-      animation: colRise 0.8s cubic-bezier(0.22, 1, 0.36, 1) both, peakGlow 3.2s ease-in-out infinite alternate;
-    }
-    .bg-glow {
-      animation: bgPulse 5s ease-in-out infinite alternate;
-    }
-    @keyframes colRise {
-      from { opacity: 0; transform: translateY(14px) scaleY(0.35); }
-      to { opacity: 1; transform: translateY(0) scaleY(1); }
-    }
-    @keyframes peakGlow {
-      0% { filter: brightness(1); }
-      100% { filter: brightness(1.22); }
-    }
-    @keyframes bgPulse {
-      0% { opacity: 0.16; }
-      100% { opacity: 0.34; }
-    }
-  </style>
   <defs>
     <linearGradient id="cityBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#061326" />
@@ -151,13 +148,13 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" widt
       <stop offset="100%" stop-color="#0D284E" />
     </linearGradient>
     <radialGradient id="glow" cx="70%" cy="45%" r="55%">
-      <stop offset="0%" stop-color="#0284C7" stop-opacity="1" />
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.26" />
       <stop offset="100%" stop-color="#061326" stop-opacity="0" />
     </radialGradient>
   </defs>
 
   <rect width="1000" height="420" rx="14" fill="url(#cityBg)" stroke="#0284C7" stroke-opacity="0.45" stroke-width="1.5" />
-  <rect class="bg-glow" width="1000" height="420" rx="14" fill="url(#glow)" />
+  <rect width="1000" height="420" rx="14" fill="url(#glow)" />
 
   <g font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
     <text x="40" y="54" fill="#38BDF8" font-size="13" font-weight="600" letter-spacing="2.2">CONTRIBUTION CITY</text>
