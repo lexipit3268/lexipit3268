@@ -104,8 +104,12 @@ for (let w = 0; w < weeks.length; w++) {
     const leftFace = `${(cx - dx).toFixed(1)},${(ty).toFixed(1)} ${(cx).toFixed(1)},${(ty + dy).toFixed(1)} ${(cx).toFixed(1)},${(cy + dy).toFixed(1)} ${(cx - dx).toFixed(1)},${(cy).toFixed(1)}`;
     const rightFace = `${(cx).toFixed(1)},${(ty + dy).toFixed(1)} ${(cx + dx).toFixed(1)},${(ty).toFixed(1)} ${(cx + dx).toFixed(1)},${(cy).toFixed(1)} ${(cx).toFixed(1)},${(cy + dy).toFixed(1)}`;
 
+    const isPeak = tier >= 3;
+    const delayMs = Math.min(1800, w * 28 + d * 35);
+    const animClass = isPeak ? "col peak" : "col";
+
     buildings.push(
-      `<g>` +
+      `<g class="${animClass}" style="animation-delay:${delayMs}ms">` +
         `<polygon points="${leftFace}" fill="${colors.left}" />` +
         `<polygon points="${rightFace}" fill="${colors.right}" />` +
         `<polygon points="${topFace}" fill="${colors.top}" />` +
@@ -115,6 +119,31 @@ for (let w = 0; w < weeks.length; w++) {
 }
 
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="100%" height="100%" role="img" aria-label="Contribution City for ${username}">
+  <style>
+    .col {
+      transform-box: fill-box;
+      transform-origin: bottom center;
+      animation: colRise 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    .peak {
+      animation: colRise 0.8s cubic-bezier(0.22, 1, 0.36, 1) both, peakGlow 3.2s ease-in-out infinite alternate;
+    }
+    .bg-glow {
+      animation: bgPulse 5s ease-in-out infinite alternate;
+    }
+    @keyframes colRise {
+      from { opacity: 0; transform: translateY(14px) scaleY(0.35); }
+      to { opacity: 1; transform: translateY(0) scaleY(1); }
+    }
+    @keyframes peakGlow {
+      0% { filter: brightness(1); }
+      100% { filter: brightness(1.22); }
+    }
+    @keyframes bgPulse {
+      0% { opacity: 0.16; }
+      100% { opacity: 0.34; }
+    }
+  </style>
   <defs>
     <linearGradient id="cityBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#061326" />
@@ -122,13 +151,13 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" widt
       <stop offset="100%" stop-color="#0D284E" />
     </linearGradient>
     <radialGradient id="glow" cx="70%" cy="45%" r="55%">
-      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.22" />
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="1" />
       <stop offset="100%" stop-color="#061326" stop-opacity="0" />
     </radialGradient>
   </defs>
 
   <rect width="1000" height="420" rx="14" fill="url(#cityBg)" stroke="#0284C7" stroke-opacity="0.45" stroke-width="1.5" />
-  <rect width="1000" height="420" rx="14" fill="url(#glow)" />
+  <rect class="bg-glow" width="1000" height="420" rx="14" fill="url(#glow)" />
 
   <g font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
     <text x="40" y="54" fill="#38BDF8" font-size="13" font-weight="600" letter-spacing="2.2">CONTRIBUTION CITY</text>
