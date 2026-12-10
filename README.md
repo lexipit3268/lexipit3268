@@ -136,5 +136,5 @@
 
 <!-- Seasonal Developer Window -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/lexipit3268/lexipit3268/seasonal-output/seasonal-ascii.svg" width="100%" alt="Seasonal Developer Window ASCII Art" />
+  <img src="https://raw.githubusercontent.com/lexipit3268/lexipit3268/seasonal-output/seasonal-ascii.svg?v=2" width="100%" alt="Seasonal ASCII Landscape" />
 </div>
