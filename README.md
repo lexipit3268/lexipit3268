@@ -12,12 +12,12 @@
 
 <!-- Contact -->
 <div align="left">
-  <img src="./assets/images/title-contact.svg?v=3" alt="Contact" />
+  <img src="./assets/images/title-contact.svg?v=4" alt="Contact" />
 </div>
 
-✉️ Email: nguyenphuocloc3268@gmail.com
-📞 Phone: 0335434891
-📍 Location: Can Tho, Vietnam
+- ✉️ Email: nguyenphuocloc3268@gmail.com
+- 📞 Phone: 0335434891
+- 📍 Location: Can Tho, Vietnam
 
 <div align="left">
   <a href="https://www.linkedin.com/in/nguyenloc3268/" target="_blank">
@@ -31,9 +31,11 @@
   </a>
 </div>
 
+<br />
+
 <!-- About Me -->
 <div align="left">
-  <img src="./assets/images/title-about.svg?v=3" alt="About Me" />
+  <img src="./assets/images/title-about.svg?v=4" alt="About Me" />
 </div>
 
 <p align="left">
@@ -45,40 +47,44 @@
 - Core Expertise: Responsive UI/UX engineering, RESTful API design, JWT/OAuth authentication and RBAC, real-time WebSocket systems, and database architecture
 - Architecture & Practices: Clean Architecture, SOLID, MVC, MVVM, OOP, and CI/CD deployments on Cloudflare Pages, Vercel, Render, and Docker
 
+<br />
+
 <!-- Tech Stack -->
 <div align="left">
-  <img src="./assets/images/title-techstack.svg?v=3" alt="Tech Stack" />
+  <img src="./assets/images/title-techstack.svg?v=4" alt="Tech Stack" />
 </div>
 
 <div align="left">
-  <img src="./assets/images/stack-frontend.svg?v=2" alt="Frontend & Mobile" /><br />
+  <img src="./assets/images/stack-frontend.svg?v=3" alt="Frontend & Mobile" /><br />
   <img src="https://skillicons.dev/icons?i=react,vue,ts,js,tailwind,vite,pinia&theme=dark" alt="Frontend & Mobile Icons" />
 </div>
 
 <br />
 
 <div align="left">
-  <img src="./assets/images/stack-backend.svg?v=2" alt="Backend & API" /><br />
+  <img src="./assets/images/stack-backend.svg?v=3" alt="Backend & API" /><br />
   <img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,cs&theme=dark" alt="Backend & API Icons" />
 </div>
 
 <br />
 
 <div align="left">
-  <img src="./assets/images/stack-database.svg?v=2" alt="Database & BaaS" /><br />
+  <img src="./assets/images/stack-database.svg?v=3" alt="Database & BaaS" /><br />
   <img src="https://skillicons.dev/icons?i=postgres,mongodb,firebase&theme=dark" alt="Database & BaaS Icons" />
 </div>
 
 <br />
 
 <div align="left">
-  <img src="./assets/images/stack-tools.svg?v=2" alt="DevOps, Cloud & Tools" /><br />
+  <img src="./assets/images/stack-tools.svg?v=3" alt="DevOps, Cloud & Tools" /><br />
   <img src="https://skillicons.dev/icons?i=docker,git,github,cloudflare,vercel,postman,figma&theme=dark" alt="DevOps, Cloud & Tools Icons" />
 </div>
 
+<br />
+
 <!-- Projects -->
 <div align="left">
-  <img src="./assets/images/title-projects.svg?v=3" alt="Featured Projects" />
+  <img src="./assets/images/title-projects.svg?v=4" alt="Featured Projects" />
 </div>
 
 | Project             | Description                                                                            | Tech Stack                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            | Links                                                                                                                    |
@@ -95,9 +101,11 @@
   </a>
 </p>
 
+<br />
+
 <!-- Activity -->
 <div align="left">
-  <img src="./assets/images/title-activity.svg?v=3" alt="GitHub Activity" />
+  <img src="./assets/images/title-activity.svg?v=4" alt="GitHub Activity" />
 </div>
 
 <div align="center">
