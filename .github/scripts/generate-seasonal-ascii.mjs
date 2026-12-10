@@ -8,26 +8,47 @@ function getVietnamDate() {
 }
 
 function getSeasonConfig(month) {
-  // month is 1..12
   if (month >= 2 && month <= 4) {
     return {
       key: "spring",
       label: "SPRING · BLOSSOM",
-      accent: "#F9A8D4",
-      secondary: "#38BDF8",
-      treeColor: "#F472B6",
-      trunkColor: "#64748B",
-      hillColor: "#1E3A5F",
-      particles: ["*", "✿", "❀", "·", "."],
-      particleColors: ["#F9A8D4", "#FBCFE8", "#38BDF8", "#BAE6FD"],
+      particles: ["✿", "❀", "*", "·", "."],
+      particleColors: ["#F472B6", "#F9A8D4", "#38BDF8", "#7DD3FC"],
       direction: "drift",
-      treeArt: [
-        "          . * .  ✿        ",
-        "       * ✿  *  ❀  *       ",
-        "      ✿ * \\ | / * ✿       ",
-        "        *  \\|/  *         ",
-        "           |||            ",
-        "           |||            ",
+      mountainColor: "#0284C7",
+      groundColor: "#0EA5E9",
+      trunkColor: "#64748B",
+      canopyColor: "#F472B6",
+      shrubColor: "#38BDF8",
+      tallTree: [
+        "          . * ✿ . * .          ",
+        "       ✿ * . \\ | / . * ❀       ",
+        "     * . ❀  \\ \\|/ /  ✿ . *     ",
+        "    ✿ * \\  ' \\ | / '  / * ❀    ",
+        "     * . \\  * \\|/ *  / . *     ",
+        "       '  \\___|||___/  '       ",
+        "              |||              ",
+        "              |||              ",
+        "             /|||\\             ",
+        "           _/ ||| \\_           ",
+      ],
+      midTree: [
+        "       . ✿ * .       ",
+        "     * ❀ \\|/ ✿ *     ",
+        "    ✿  * \\|/ *  ❀    ",
+        "      '---|||---'    ",
+        "          |||        ",
+        "         /|||\\       ",
+      ],
+      shrubLeft: [
+        "   .✿*❀.    ,✿,   ",
+        "  (❀*✿*❀)  (✿*❀)  ",
+        " ,,\\|/|/,,,,\\|/,, ",
+      ],
+      shrubRight: [
+        "    .❀*✿.      .✿.   ",
+        "   (✿*❀*✿)   .(❀*✿). ",
+        " ,,,\\|/|/,,,,,\\|/|/,,",
       ],
     };
   }
@@ -35,21 +56,43 @@ function getSeasonConfig(month) {
     return {
       key: "summer",
       label: "SUMMER · FIREFLIES",
-      accent: "#FDE047",
-      secondary: "#38BDF8",
-      treeColor: "#2DD4BF",
-      trunkColor: "#64748B",
-      hillColor: "#0F3D5E",
       particles: ["✦", "·", "*", "+"],
-      particleColors: ["#FDE047", "#FEF08A", "#38BDF8", "#7DD3FC"],
+      particleColors: ["#FACC15", "#FDE047", "#38BDF8", "#7DD3FC"],
       direction: "float",
-      treeArt: [
-        "         .~~~~~.          ",
-        "       .~~~~~~~~~.        ",
-        "      ~~~~~~~~~~~~~       ",
-        "       '~~~\\|/~~~'        ",
-        "           |||            ",
-        "           |||            ",
+      mountainColor: "#0284C7",
+      groundColor: "#0EA5E9",
+      trunkColor: "#64748B",
+      canopyColor: "#2DD4BF",
+      shrubColor: "#38BDF8",
+      tallTree: [
+        "          .~~~~~~~~~.          ",
+        "       .~~~~~~~~~~~~~~~.       ",
+        "     ~~~~~~~~~~~~~~~~~~~~~     ",
+        "    ~~~~~~\\  \\ | /  /~~~~~~    ",
+        "     ~~~~~~\\  \\|/  /~~~~~~     ",
+        "       '~~~~\\__|||__/~~~~'     ",
+        "              |||              ",
+        "              |||              ",
+        "             /|||\\             ",
+        "           _/ ||| \\_           ",
+      ],
+      midTree: [
+        "       .~~~~~.       ",
+        "     .~~~~~~~~~.     ",
+        "    ~~~~\\ | /~~~~    ",
+        "     '---|||---'     ",
+        "         |||         ",
+        "        /|||\\        ",
+      ],
+      shrubLeft: [
+        "  \\|/  \\|//   ,~~~, ",
+        "  \\|/  \\|/   (~~~~~)",
+        " ,,|,,,,|,,,,,\\|/|/,",
+      ],
+      shrubRight: [
+        "   .~~~~.    \\|//  \\|/",
+        "  (~~~~~~)   \\|/   \\|/",
+        " ,,\\|/|/,,,,,,|,,,,,|,",
       ],
     };
   }
@@ -57,47 +100,94 @@ function getSeasonConfig(month) {
     return {
       key: "autumn",
       label: "AUTUMN · FALLING LEAVES",
-      accent: "#FBBF24",
-      secondary: "#FB923C",
-      treeColor: "#F59E0B",
-      trunkColor: "#78716C",
-      hillColor: "#1E3A5F",
       particles: ["~", ",", "'", "*", "·"],
-      particleColors: ["#FBBF24", "#F59E0B", "#FB923C", "#FDE68A"],
+      particleColors: ["#FBBF24", "#F59E0B", "#FB923C", "#38BDF8"],
       direction: "fall",
-      treeArt: [
-        "         ,~~~'~~~.        ",
-        "       ~'  ,   ~  '~      ",
-        "      ~  '  \\|/  ,  ~     ",
-        "        '~~~\\|/~~~'       ",
-        "            |||           ",
-        "            |||           ",
+      mountainColor: "#0284C7",
+      groundColor: "#0EA5E9",
+      trunkColor: "#78716C",
+      canopyColor: "#F59E0B",
+      shrubColor: "#FBBF24",
+      tallTree: [
+        "          ,~~~'~'~~~.          ",
+        "       ~'  ,  ~  '  ~'~        ",
+        "     ~  '  \\  \\|/  /  ,  ~     ",
+        "    '  ~  , \\  |  / ,  ~  '    ",
+        "      ~  '   \\ | /   '  ~      ",
+        "        '~~~~~|||~~~~~'        ",
+        "              |||              ",
+        "              |||              ",
+        "             /|||\\             ",
+        "           _/ ||| \\_           ",
+      ],
+      midTree: [
+        "       ,~~~'~~~.     ",
+        "     ~'  ,   '  '~   ",
+        "    ~  ' \\ | / ,  ~  ",
+        "      '---|||---'    ",
+        "          |||        ",
+        "         /|||\\       ",
+      ],
+      shrubLeft: [
+        "   ,~'~,.    ,'~',   ",
+        "  (~','~)   (~,~'~)  ",
+        " ,,\\|/|/,,,,,\\|/,,,' ",
+      ],
+      shrubRight: [
+        "    ,~'~,.     ,'~', ",
+        "   (~',~'~)  .(~','~)",
+        " ,,,\\|/|/,,,,,\\|/|/,,",
       ],
     };
   }
   return {
     key: "winter",
     label: "WINTER · SNOWFALL",
-    accent: "#E0F2FE",
-    secondary: "#38BDF8",
-    treeColor: "#7DD3FC",
-    trunkColor: "#64748B",
-    hillColor: "#173459",
     particles: ["*", "·", "+", "❄", "."],
-    particleColors: ["#FFFFFF", "#E0F2FE", "#BAE6FD", "#38BDF8"],
+    particleColors: ["#BAE6FD", "#7DD3FC", "#38BDF8", "#0284C7"],
     direction: "fall",
-    treeArt: [
-      "            *             ",
-      "           /.\\            ",
-      "          /..'\\           ",
-      "         /'.'..'\\         ",
-      "        /..'*'..\\'        ",
-      "           |||            ",
+    mountainColor: "#1E40AF",
+    groundColor: "#0284C7",
+    trunkColor: "#64748B",
+    canopyColor: "#38BDF8",
+    shrubColor: "#7DD3FC",
+    tallTree: [
+      "               *               ",
+      "              /.\\              ",
+      "             /..'\\             ",
+      "            /'.'..'\\           ",
+      "           /..'..'..'\\         ",
+      "          /'.'.'*'.'.'\\        ",
+      "         /..'..'..'..'..\\      ",
+      "        /'.'*'.'.'.'*'.'.\\     ",
+      "       /..'..'..'..'..'..'\\    ",
+      "              |||              ",
+      "              |||              ",
+      "             /|||\\             ",
+    ],
+    midTree: [
+      "          *          ",
+      "         /.\\         ",
+      "        /..'\\        ",
+      "       /'.'*'\\       ",
+      "      /..'..'..\\     ",
+      "     /'.'*'.'.'.\\    ",
+      "         |||         ",
+      "        /|||\\        ",
+    ],
+    shrubLeft: [
+      "    .*.*.      .*.   ",
+      "   (*.*.*)   (*.*.*) ",
+      " ,,\\|/|/,,,,,\\|/|/,, ",
+    ],
+    shrubRight: [
+      "    .*.*.     \\|//   ",
+      "   (*.*.*)    \\|/  .*",
+      " ,,,\\|/|/,,,,,,|,,,*,",
     ],
   };
 }
 
-// Deterministic PRNG so particle layout is balanced and reproducible
 function seededRandom(seed) {
   let s = seed % 2147483647;
   if (s <= 0) s += 2147483646;
@@ -110,37 +200,34 @@ function seededRandom(seed) {
 const vnDate = getVietnamDate();
 const month = vnDate.getMonth() + 1;
 const season = getSeasonConfig(month);
-const rand = seededRandom(month * 1337 + 42);
+const rand = seededRandom(month * 1337 + 99);
 
-// Window bounds inside 1000x280 SVG: x=42..562, y=38..236
-const winX = 42;
-const winY = 38;
-const winW = 520;
-const winH = 198;
+const width = 1000;
+const height = 360;
 
 const particleElements = [];
-const particleCount = 24;
+const particleCount = 34;
 
 for (let i = 0; i < particleCount; i++) {
   const char = season.particles[i % season.particles.length];
   const color = season.particleColors[i % season.particleColors.length];
-  const startX = Math.round(winX + 16 + rand() * (winW - 32));
-  const dur = (4.2 + rand() * 4.5).toFixed(2);
-  const begin = (-rand() * 7).toFixed(2);
-  const fontSize = char === "❄" || char === "✿" || char === "❀" ? 13 : 14;
+  const startX = Math.round(20 + rand() * (width - 40));
+  const dur = (4.5 + rand() * 5.0).toFixed(2);
+  const begin = (-rand() * 8).toFixed(2);
+  const fontSize = char === "❄" || char === "✿" || char === "❀" ? 15 : 16;
 
   let startY;
   let endX;
   let endY;
 
   if (season.direction === "float") {
-    startY = winY + winH - 12;
-    endX = startX + Math.round((rand() - 0.5) * 44);
-    endY = winY + 14;
+    startY = height - 24;
+    endX = startX + Math.round((rand() - 0.5) * 60);
+    endY = 20;
   } else {
-    startY = winY + 8;
-    endX = startX + Math.round(14 + rand() * 34);
-    endY = winY + winH - 8;
+    startY = 12;
+    endX = startX + Math.round(20 + rand() * 48);
+    endY = height - 18;
   }
 
   particleElements.push(
@@ -151,114 +238,45 @@ for (let i = 0; i < particleCount; i++) {
   );
 }
 
-const steamElements = [
-  { x: 856, delay: "0s", dur: "2.8s", char: "(" },
-  { x: 866, delay: "-0.9s", dur: "3.1s", char: ")" },
-  { x: 861, delay: "-1.8s", dur: "2.6s", char: "~" },
-].map(
-  (s) =>
-    `<text x="${s.x}" y="168" fill="#7DD3FC" font-size="14" opacity="0">${s.char}` +
-      `<animateTransform attributeName="transform" type="translate" from="0 0" to="4 -26" dur="${s.dur}" begin="${s.delay}" repeatCount="indefinite" />` +
-      `<animate attributeName="opacity" values="0;0.85;0" keyTimes="0;0.45;1" dur="${s.dur}" begin="${s.delay}" repeatCount="indefinite" />` +
-    `</text>`
-);
+function renderLines(lines, x, startY, lineHeight, color, fontSize = 14) {
+  return lines
+    .map(
+      (line, idx) =>
+        `<text x="${x}" y="${startY + idx * lineHeight}" fill="${color}" font-size="${fontSize}" xml:space="preserve">${line}</text>`
+    )
+    .join("\n    ");
+}
 
-const treeLines = season.treeArt
-  .map(
-    (line, idx) =>
-      `<text x="305" y="${142 + idx * 14}" fill="${season.treeColor}" font-size="13" xml:space="preserve">${line}</text>`
-  )
-  .join("\n      ");
+const tallTreeY = 312 - season.tallTree.length * 16;
+const midTreeY = 312 - season.midTree.length * 16;
 
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" width="100%" height="100%" role="img" aria-label="Seasonal Developer Window - ${season.label}">
-  <defs>
-    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#061326" />
-      <stop offset="55%" stop-color="#0A192F" />
-      <stop offset="100%" stop-color="#0D284E" />
-    </linearGradient>
-    <linearGradient id="winSky" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#040E1D" />
-      <stop offset="100%" stop-color="#0A2342" />
-    </linearGradient>
-    <clipPath id="windowClip">
-      <rect x="${winX + 6}" y="${winY + 6}" width="${winW - 12}" height="${winH - 12}" rx="4" />
-    </clipPath>
-  </defs>
-
-  <rect width="1000" height="280" rx="14" fill="url(#cardBg)" stroke="#0284C7" stroke-opacity="0.45" stroke-width="1.5" />
-
+const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" width="100%" height="100%" role="img" aria-label="Seasonal ASCII Landscape - ${season.label}">
   <g font-family="JetBrains Mono, Consolas, Courier New, monospace">
-    <!-- Top Status Bar -->
-    <text x="42" y="25" fill="#38BDF8" font-size="11.5" font-weight="600" letter-spacing="1.6">SEASON // ${season.label}</text>
-    <text x="958" y="25" text-anchor="end" fill="#64748B" font-size="11.5" letter-spacing="1">CAN THO, VN · UTC+7</text>
+    <!-- Crescent Moon & Stars -->
+    <text x="95" y="64" fill="#7DD3FC" font-size="16" xml:space="preserve">  _..</text>
+    <text x="95" y="82" fill="#7DD3FC" font-size="16" xml:space="preserve"> /   )</text>
+    <text x="95" y="100" fill="#7DD3FC" font-size="16" xml:space="preserve"> \\__/</text>
+    <text x="270" y="54" fill="#38BDF8" font-size="14" xml:space="preserve">·    ✦         ·</text>
+    <text x="530" y="70" fill="#7DD3FC" font-size="14" xml:space="preserve">·       ✦    ·</text>
+    <text x="810" y="56" fill="#38BDF8" font-size="14" xml:space="preserve">·   ✦      ·</text>
 
-    <!-- Cozy Window Scene -->
-    <rect x="${winX}" y="${winY}" width="${winW}" height="${winH}" rx="8" fill="url(#winSky)" stroke="#0284C7" stroke-opacity="0.65" stroke-width="1.5" />
-    <line x1="${winX + winW / 2}" y1="${winY}" x2="${winX + winW / 2}" y2="${winY + winH}" stroke="#0284C7" stroke-opacity="0.25" stroke-width="1.2" />
-    <line x1="${winX}" y1="${winY + winH / 2 + 12}" x2="${winX + winW}" y2="${winY + winH / 2 + 12}" stroke="#0284C7" stroke-opacity="0.25" stroke-width="1.2" />
+    <!-- Distant Layered Mountains -->
+    <text x="24" y="254" fill="${season.mountainColor}" fill-opacity="0.55" font-size="14" xml:space="preserve">          /\\                /\\__                  /\\              /\\__</text>
+    <text x="24" y="272" fill="${season.mountainColor}" fill-opacity="0.65" font-size="14" xml:space="preserve">     /\\  /  \\    /\\        /    \\    /\\__        /  \\    /\\      /    \\</text>
+    <text x="24" y="290" fill="${season.mountainColor}" fill-opacity="0.75" font-size="14" xml:space="preserve"> ___/  \\/    \\__/  \\______/      \\__/    \\______/    \\__/  \\____/      \\___</text>
 
-    <g clip-path="url(#windowClip)">
-      <!-- Moon & Distant Stars -->
-      <text x="86" y="72" fill="#BAE6FD" font-size="15" xml:space="preserve">  _..</text>
-      <text x="86" y="86" fill="#BAE6FD" font-size="15" xml:space="preserve"> /   )</text>
-      <text x="86" y="100" fill="#BAE6FD" font-size="15" xml:space="preserve"> \__/</text>
-      <text x="205" y="68" fill="#7DD3FC" font-size="12">·   ✦       ·</text>
-      <text x="420" y="74" fill="#7DD3FC" font-size="12">·      ✦   ·</text>
+    <!-- Flora: Left Shrubs, Tall Tree, Mid Tree, Right Shrubs -->
+    ${renderLines(season.shrubLeft, 36, 266, 15, season.shrubColor, 13.5)}
+    ${renderLines(season.tallTree, 240, tallTreeY, 16, season.canopyColor, 14.5)}
+    ${renderLines(season.midTree, 635, midTreeY, 16, season.canopyColor, 14.5)}
+    ${renderLines(season.shrubRight, 795, 266, 15, season.shrubColor, 13.5)}
 
-      <!-- Distant Hills -->
-      <text x="52" y="198" fill="${season.hillColor}" font-size="13" xml:space="preserve">      /\\          /\\        /\\__        /\\</text>
-      <text x="52" y="212" fill="${season.hillColor}" font-size="13" xml:space="preserve">  ___/  \\___  ___/  \\__  __/    \\___ __/  \\___</text>
-      <text x="52" y="226" fill="#0F294A" font-size="13" xml:space="preserve">~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</text>
+    <!-- Ground Horizon & Grass Tufts -->
+    <text x="16" y="314" fill="${season.groundColor}" fill-opacity="0.7" font-size="13.5" xml:space="preserve">~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</text>
+    <text x="28" y="334" fill="${season.shrubColor}" fill-opacity="0.6" font-size="13" xml:space="preserve">  ,,   ,,,     ''    ,,,     ,,     ''    ,,,      ,,    '''     ,,,      ,,     ''    ,,,     ,,</text>
 
-      <!-- Seasonal Tree -->
-      ${treeLines}
-
-      <!-- Animated Seasonal Particles -->
-      ${particleElements.join("\n      ")}
-    </g>
-
-    <!-- Developer Desk Scene -->
-    <g fill="#E2E8F0" font-size="13" xml:space="preserve">
-      <!-- Monitor -->
-      <text x="605" y="74" fill="#38BDF8">  +-----------------------------+</text>
-      <text x="605" y="90" fill="#38BDF8">  |</text>
-      <text x="629" y="90" fill="#7DD3FC">const dev = "lexipit3268";</text>
-      <text x="845" y="90" fill="#38BDF8">|</text>
-
-      <text x="605" y="106" fill="#38BDF8">  |</text>
-      <text x="629" y="106" fill="#93C5FD">status: "building"</text>
-      <text x="845" y="106" fill="#38BDF8">|</text>
-
-      <text x="605" y="122" fill="#38BDF8">  |</text>
-      <text x="629" y="122" fill="#BAE6FD">&gt; ready_</text>
-      <text x="845" y="122" fill="#38BDF8">|</text>
-
-      <text x="605" y="138" fill="#38BDF8">  +-----------------------------+</text>
-      <text x="605" y="154" fill="#0284C7">               |   |</text>
-      <text x="605" y="170" fill="#0284C7">            ___|___|___</text>
-
-      <!-- Blinking Cursor Accent -->
-      <rect x="694" y="112" width="8" height="12" fill="#38BDF8">
-        <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite" />
-      </rect>
-
-      <!-- Coffee Mug -->
-      <text x="844" y="182" fill="#7DD3FC"> .---.</text>
-      <text x="844" y="196" fill="#38BDF8"> |   |)</text>
-      <text x="844" y="210" fill="#0284C7"> '---'</text>
-
-      <!-- Keyboard & Desk Surface -->
-      <text x="605" y="196" fill="#94A3B8">    [===================]  (_)</text>
-      <text x="588" y="224" fill="#0284C7">============================================</text>
-    </g>
-
-    <!-- Animated Coffee Steam -->
-    ${steamElements.join("\n    ")}
-
-    <!-- Bottom Caption -->
-    <text x="42" y="260" fill="#64748B" font-size="11">Auto-updated daily via GitHub Actions · ${season.key.toUpperCase()} MODE</text>
-    <text x="958" y="260" text-anchor="end" fill="#38BDF8" font-size="11">@lexipit3268</text>
+    <!-- Animated Seasonal Particles -->
+    ${particleElements.join("\n    ")}
   </g>
 </svg>
 `;
