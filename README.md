@@ -12,7 +12,7 @@
 
 <!-- Contact -->
 <div align="left">
-  <img src="./assets/images/title-contact.svg?v=4" alt="Contact" />
+  <img src="./assets/images/title-contact.svg?v=5" alt="Contact" />
 </div>
 
 - ✉️ Email: nguyenphuocloc3268@gmail.com
@@ -35,14 +35,21 @@
 
 <!-- About Me -->
 <div align="left">
-  <img src="./assets/images/title-about.svg?v=4" alt="About Me" />
+  <img src="./assets/images/title-about.svg?v=5" alt="About Me" />
 </div>
 
 <p align="left">
   Fullstack Developer specializing in React, Vue.js, Node.js, and ASP.NET Core, with hands-on experience building and deploying production-ready web, mobile, and AI-powered applications.
 </p>
 
-- Education: B.Eng. in Software Engineering at Can Tho University (2023 - 2027 Expected), GPA: 3.70/4.0, English: TOEIC L&R 750
+<div align="left">
+  <img src="https://img.shields.io/badge/Can%20Tho%20University-Software%20Engineering%20(2023--2027)-0A3678?style=for-the-badge&labelColor=0A192F" alt="Can Tho University - Software Engineering" />
+  <img src="https://img.shields.io/badge/GPA-3.70%20%2F%204.0-0A3678?style=for-the-badge&labelColor=0A192F&logo=googleanalytics&logoColor=38BDF8" alt="GPA 3.70 / 4.0" />
+  <img src="https://img.shields.io/badge/TOEIC%20L%26R-750-0A3678?style=for-the-badge&labelColor=0A192F&logo=googletranslate&logoColor=38BDF8" alt="TOEIC L&R 750" />
+</div>
+
+<br />
+
 - Production Impact: Built and deployed CTU Student's Tools serving 3,000+ users with over 1.1M Cloudflare requests during peak admission periods
 - Core Expertise: Responsive UI/UX engineering, RESTful API design, JWT/OAuth authentication and RBAC, real-time WebSocket systems, and database architecture
 - Architecture & Practices: Clean Architecture, SOLID, MVC, MVVM, OOP, and CI/CD deployments on Cloudflare Pages, Vercel, Render, and Docker
@@ -51,7 +58,7 @@
 
 <!-- Tech Stack -->
 <div align="left">
-  <img src="./assets/images/title-techstack.svg?v=4" alt="Tech Stack" />
+  <img src="./assets/images/title-techstack.svg?v=5" alt="Tech Stack" />
 </div>
 
 <div align="left">
@@ -84,7 +91,7 @@
 
 <!-- Projects -->
 <div align="left">
-  <img src="./assets/images/title-projects.svg?v=4" alt="Featured Projects" />
+  <img src="./assets/images/title-projects.svg?v=5" alt="Featured Projects" />
 </div>
 
 | Project             | Description                                                                            | Tech Stack                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            | Links                                                                                                                    |
@@ -105,7 +112,7 @@
 
 <!-- Activity -->
 <div align="left">
-  <img src="./assets/images/title-activity.svg?v=4" alt="GitHub Activity" />
+  <img src="./assets/images/title-activity.svg?v=5" alt="GitHub Activity" />
 </div>
 
 <div align="center">
