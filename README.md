@@ -62,57 +62,30 @@
 <!-- Tech Stack -->
 <h2 align="left">Tech Stack</h2>
 
-<p align="left">Frontend &amp; Mobile</p>
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="36" height="36" alt="React / React Native" title="React / React Native" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/expo" width="36" height="36" alt="Expo" title="Expo" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" width="36" height="36" alt="Vue.js" title="Vue.js" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="36" height="36" alt="TypeScript" title="TypeScript" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="36" height="36" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="36" height="36" alt="Tailwind CSS" title="Tailwind CSS" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" width="36" height="36" alt="Vite" title="Vite" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/zustand/zustand-original.svg" width="36" height="36" alt="Zustand" title="Zustand" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/reactquery/FF4154" width="36" height="36" alt="TanStack Query" title="TanStack Query" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/pinia/FFD859" width="36" height="36" alt="Pinia" title="Pinia" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/antdesign/antdesign-original.svg" width="36" height="36" alt="Ant Design" title="Ant Design" />
+  <img src="./assets/images/stack-frontend.svg" alt="Frontend & Mobile" /><br />
+  <img src="https://skillicons.dev/icons?i=react,vue,ts,js,tailwind,vite,pinia&theme=dark" alt="Frontend & Mobile Icons" />
 </div>
 
 <br />
 
-<p align="left">Backend &amp; API</p>
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="36" height="36" alt="Node.js" title="Node.js" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" width="36" height="36" alt="Express.js" title="Express.js" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" width="36" height="36" alt="ASP.NET Core" title="ASP.NET Core" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="36" height="36" alt="C#" title="C#" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/jsonwebtokens/FB015B" width="36" height="36" alt="JWT" title="JWT" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" width="36" height="36" alt="Swagger" title="Swagger" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/socketio/socketio-original.svg" width="36" height="36" alt="WebSocket" title="WebSocket" />
+  <img src="./assets/images/stack-backend.svg" alt="Backend & API" /><br />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,cs&theme=dark" alt="Backend & API Icons" />
 </div>
 
 <br />
 
-<p align="left">Database &amp; BaaS</p>
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="36" height="36" alt="PostgreSQL" title="PostgreSQL" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="36" height="36" alt="MongoDB" title="MongoDB" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="36" height="36" alt="SQL Server" title="SQL Server" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" width="36" height="36" alt="Firebase" title="Firebase" />
+  <img src="./assets/images/stack-database.svg" alt="Database & BaaS" /><br />
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,firebase&theme=dark" alt="Database & BaaS Icons" />
 </div>
 
 <br />
 
-<p align="left">DevOps, Cloud &amp; Tools</p>
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="36" height="36" alt="Docker" title="Docker" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="36" height="36" alt="Git" title="Git" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="36" height="36" alt="GitHub" title="GitHub" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflare/cloudflare-original.svg" width="36" height="36" alt="Cloudflare Pages" title="Cloudflare Pages" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg" width="36" height="36" alt="Vercel" title="Vercel" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/render/46E3B7" width="36" height="36" alt="Render" title="Render" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/cloudinary/3448C5" width="36" height="36" alt="Cloudinary" title="Cloudinary" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" width="36" height="36" alt="Postman" title="Postman" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="36" height="36" alt="Figma" title="Figma" />
+  <img src="./assets/images/stack-tools.svg" alt="DevOps, Cloud & Tools" /><br />
+  <img src="https://skillicons.dev/icons?i=docker,git,github,cloudflare,vercel,postman,figma&theme=dark" alt="DevOps, Cloud & Tools Icons" />
 </div>
 
 <!-- Section Break -->
@@ -160,6 +133,12 @@
 
 <div align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=lexipit3268&theme=neon" width="100%" alt="Top Languages" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/lexipit3268/lexipit3268/city-output/contribution-city.svg" width="100%" alt="Contribution City" />
 </div>
 
 <br />
