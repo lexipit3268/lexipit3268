@@ -146,6 +146,13 @@
 <h2 align="left">GitHub Activity</h2>
 
 <div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=lexipit3268&show_icons=true&bg_color=0A192F&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0&border_color=0284C7&border_radius=10" height="170" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com?user=lexipit3268&background=0A192F&border=0284C7&stroke=0284C7&ring=38BDF8&fire=38BDF8&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=38BDF8&sideLabels=E2E8F0&dates=94A3B8&border_radius=10" height="170" alt="GitHub Streak" />
+</div>
+
+<br />
+
+<div align="center">
   <img src="https://www.gitskins.com/api/section/heatmap?username=lexipit3268&theme=neon" width="100%" alt="Contribution Activity" />
 </div>
 
