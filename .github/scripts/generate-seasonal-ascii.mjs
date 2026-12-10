@@ -271,6 +271,17 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${hei
     ${renderLines(season.midTree, 635, midTreeY, 16, season.canopyColor, 14.5)}
     ${renderLines(season.shrubRight, 795, 266, 15, season.shrubColor, 13.5)}
 
+    <!-- Couple Walking Together (Male & Female) -->
+    <g font-size="14" xml:space="preserve">
+      <text x="515" y="264" fill="#BAE6FD">  O  </text>
+      <text x="558" y="264" fill="#F9A8D4"> ,o, </text>
+      <text x="515" y="281" fill="#BAE6FD"> /|\\</text>
+      <text x="548" y="281" fill="#E2E8F0">--</text>
+      <text x="564" y="281" fill="#F9A8D4">/|\\ </text>
+      <text x="515" y="298" fill="#BAE6FD"> / \\ </text>
+      <text x="558" y="298" fill="#F9A8D4"> /_\\ </text>
+    </g>
+
     <!-- Ground Horizon & Grass Tufts -->
     <text x="16" y="314" fill="${season.groundColor}" fill-opacity="0.7" font-size="13.5" xml:space="preserve">~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</text>
     <text x="28" y="334" fill="${season.shrubColor}" fill-opacity="0.6" font-size="13" xml:space="preserve">  ,,   ,,,     ''    ,,,     ,,     ''    ,,,      ,,    '''     ,,,      ,,     ''    ,,,     ,,</text>
