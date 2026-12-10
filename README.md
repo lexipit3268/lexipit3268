@@ -16,7 +16,9 @@
 </div>
 
 <!-- Contact -->
-<h2 align="left">Contact</h2>
+<div align="left">
+  <img src="./assets/images/title-contact.svg" alt="Contact" />
+</div>
 
 - ✉️ Email: nguyenphuocloc3268@gmail.com
 - 📞 Phone: 0335434891
@@ -43,7 +45,9 @@
 </div>
 
 <!-- About Me -->
-<h2 align="left">About Me</h2>
+<div align="left">
+  <img src="./assets/images/title-about.svg" alt="About Me" />
+</div>
 
 <p align="left">
   Fullstack Developer specializing in React, Vue.js, Node.js, and ASP.NET Core, with hands-on experience building and deploying production-ready web, mobile, and AI-powered applications.
@@ -60,7 +64,9 @@
 </div>
 
 <!-- Tech Stack -->
-<h2 align="left">Tech Stack</h2>
+<div align="left">
+  <img src="./assets/images/title-techstack.svg" alt="Tech Stack" />
+</div>
 
 <div align="left">
   <img src="./assets/images/stack-frontend.svg" alt="Frontend & Mobile" /><br />
@@ -94,7 +100,9 @@
 </div>
 
 <!-- Projects -->
-<h2 align="left">Featured Projects</h2>
+<div align="left">
+  <img src="./assets/images/title-projects.svg" alt="Featured Projects" />
+</div>
 
 | Project             | Description                                                                            | Tech Stack                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            | Links                                                                                                                    |
 | :------------------ | :------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :----------------------------------------------------------------------------------------------------------------------- |
@@ -116,7 +124,9 @@
 </div>
 
 <!-- Activity -->
-<h2 align="left">GitHub Activity</h2>
+<div align="left">
+  <img src="./assets/images/title-activity.svg" alt="GitHub Activity" />
+</div>
 
 <div align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=lexipit3268&show_icons=true&include_all_commits=true&theme=blue_navy&hide_border=true&title_color=00C6FF&icon_color=00C6FF" height="170" alt="GitHub Stats" />
