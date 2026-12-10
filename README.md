@@ -134,7 +134,7 @@
 
 <br />
 
-<!-- Footer -->
+<!-- Seasonal Developer Window -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A3678,50:0284C7,100:38BDF8&height=120&section=footer" width="100%" alt="Footer Wave" />
+  <img src="https://raw.githubusercontent.com/lexipit3268/lexipit3268/seasonal-output/seasonal-ascii.svg" width="100%" alt="Seasonal Developer Window ASCII Art" />
 </div>
