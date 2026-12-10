@@ -202,16 +202,16 @@ const month = vnDate.getMonth() + 1;
 const season = getSeasonConfig(month);
 const rand = seededRandom(month * 1337 + 99);
 
-const width = 1000;
-const height = 360;
+const width = 760;
+const height = 320;
 
 const particleElements = [];
-const particleCount = 34;
+const particleCount = 30;
 
 for (let i = 0; i < particleCount; i++) {
   const char = season.particles[i % season.particles.length];
   const color = season.particleColors[i % season.particleColors.length];
-  const startX = Math.round(20 + rand() * (width - 40));
+  const startX = Math.round(16 + rand() * (width - 32));
   const dur = (4.5 + rand() * 5.0).toFixed(2);
   const begin = (-rand() * 8).toFixed(2);
   const fontSize = char === "❄" || char === "✿" || char === "❀" ? 15 : 16;
@@ -221,13 +221,13 @@ for (let i = 0; i < particleCount; i++) {
   let endY;
 
   if (season.direction === "float") {
-    startY = height - 24;
-    endX = startX + Math.round((rand() - 0.5) * 60);
-    endY = 20;
+    startY = height - 20;
+    endX = startX + Math.round((rand() - 0.5) * 52);
+    endY = 18;
   } else {
     startY = 12;
-    endX = startX + Math.round(20 + rand() * 48);
-    endY = height - 18;
+    endX = startX + Math.round(16 + rand() * 40);
+    endY = height - 16;
   }
 
   particleElements.push(
@@ -247,44 +247,44 @@ function renderLines(lines, x, startY, lineHeight, color, fontSize = 14) {
     .join("\n    ");
 }
 
-const tallTreeY = 312 - season.tallTree.length * 16;
-const midTreeY = 312 - season.midTree.length * 16;
+const tallTreeY = 274 - season.tallTree.length * 16;
+const midTreeY = 274 - season.midTree.length * 16;
 
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" width="100%" height="100%" role="img" aria-label="Seasonal ASCII Landscape - ${season.label}">
   <g font-family="JetBrains Mono, Consolas, Courier New, monospace">
     <!-- Crescent Moon & Stars -->
-    <text x="95" y="64" fill="#7DD3FC" font-size="16" xml:space="preserve">  _..</text>
-    <text x="95" y="82" fill="#7DD3FC" font-size="16" xml:space="preserve"> /   )</text>
-    <text x="95" y="100" fill="#7DD3FC" font-size="16" xml:space="preserve"> \\__/</text>
-    <text x="270" y="54" fill="#38BDF8" font-size="14" xml:space="preserve">·    ✦         ·</text>
-    <text x="530" y="70" fill="#7DD3FC" font-size="14" xml:space="preserve">·       ✦    ·</text>
-    <text x="810" y="56" fill="#38BDF8" font-size="14" xml:space="preserve">·   ✦      ·</text>
+    <text x="48" y="48" fill="#7DD3FC" font-size="16" xml:space="preserve">  _..</text>
+    <text x="48" y="66" fill="#7DD3FC" font-size="16" xml:space="preserve"> /   )</text>
+    <text x="48" y="84" fill="#7DD3FC" font-size="16" xml:space="preserve"> \\__/</text>
+    <text x="200" y="42" fill="#38BDF8" font-size="14" xml:space="preserve">·    ✦         ·</text>
+    <text x="415" y="56" fill="#7DD3FC" font-size="14" xml:space="preserve">·       ✦    ·</text>
+    <text x="615" y="44" fill="#38BDF8" font-size="14" xml:space="preserve">·   ✦      ·</text>
 
     <!-- Distant Layered Mountains -->
-    <text x="24" y="254" fill="${season.mountainColor}" fill-opacity="0.55" font-size="14" xml:space="preserve">          /\\                /\\__                  /\\              /\\__</text>
-    <text x="24" y="272" fill="${season.mountainColor}" fill-opacity="0.65" font-size="14" xml:space="preserve">     /\\  /  \\    /\\        /    \\    /\\__        /  \\    /\\      /    \\</text>
-    <text x="24" y="290" fill="${season.mountainColor}" fill-opacity="0.75" font-size="14" xml:space="preserve"> ___/  \\/    \\__/  \\______/      \\__/    \\______/    \\__/  \\____/      \\___</text>
+    <text x="16" y="216" fill="${season.mountainColor}" fill-opacity="0.55" font-size="14" xml:space="preserve">       /\\              /\\__                /\\            /\\__</text>
+    <text x="16" y="234" fill="${season.mountainColor}" fill-opacity="0.65" font-size="14" xml:space="preserve">  /\\  /  \\    /\\      /    \\    /\\__      /  \\    /\\    /    \\</text>
+    <text x="16" y="252" fill="${season.mountainColor}" fill-opacity="0.75" font-size="14" xml:space="preserve">_/  \\/    \\__/  \\____/      \\__/    \\____/    \\__/  \\__/      \\_</text>
 
     <!-- Flora: Left Shrubs, Tall Tree, Mid Tree, Right Shrubs -->
-    ${renderLines(season.shrubLeft, 36, 266, 15, season.shrubColor, 13.5)}
-    ${renderLines(season.tallTree, 240, tallTreeY, 16, season.canopyColor, 14.5)}
-    ${renderLines(season.midTree, 635, midTreeY, 16, season.canopyColor, 14.5)}
-    ${renderLines(season.shrubRight, 795, 266, 15, season.shrubColor, 13.5)}
+    ${renderLines(season.shrubLeft, 18, 228, 15, season.shrubColor, 13.5)}
+    ${renderLines(season.tallTree, 145, tallTreeY, 16, season.canopyColor, 14.5)}
+    ${renderLines(season.midTree, 490, midTreeY, 16, season.canopyColor, 14.5)}
+    ${renderLines(season.shrubRight, 600, 228, 15, season.shrubColor, 13.5)}
 
     <!-- Couple Walking Together (Male & Female) -->
     <g font-size="14" xml:space="preserve">
-      <text x="515" y="264" fill="#BAE6FD">  O  </text>
-      <text x="558" y="264" fill="#F9A8D4"> ,o, </text>
-      <text x="515" y="281" fill="#BAE6FD"> /|\\</text>
-      <text x="548" y="281" fill="#E2E8F0">--</text>
-      <text x="564" y="281" fill="#F9A8D4">/|\\ </text>
-      <text x="515" y="298" fill="#BAE6FD"> / \\ </text>
-      <text x="558" y="298" fill="#F9A8D4"> /_\\ </text>
+      <text x="395" y="226" fill="#BAE6FD">  O  </text>
+      <text x="438" y="226" fill="#F9A8D4"> ,o, </text>
+      <text x="395" y="243" fill="#BAE6FD"> /|\\</text>
+      <text x="428" y="243" fill="#E2E8F0">--</text>
+      <text x="444" y="243" fill="#F9A8D4">/|\\ </text>
+      <text x="395" y="260" fill="#BAE6FD"> / \\ </text>
+      <text x="438" y="260" fill="#F9A8D4"> /_\\ </text>
     </g>
 
     <!-- Ground Horizon & Grass Tufts -->
-    <text x="16" y="314" fill="${season.groundColor}" fill-opacity="0.7" font-size="13.5" xml:space="preserve">~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</text>
-    <text x="28" y="334" fill="${season.shrubColor}" fill-opacity="0.6" font-size="13" xml:space="preserve">  ,,   ,,,     ''    ,,,     ,,     ''    ,,,      ,,    '''     ,,,      ,,     ''    ,,,     ,,</text>
+    <text x="14" y="276" fill="${season.groundColor}" fill-opacity="0.7" font-size="13.5" xml:space="preserve">~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</text>
+    <text x="20" y="296" fill="${season.shrubColor}" fill-opacity="0.6" font-size="13" xml:space="preserve"> ,,   ,,,     ''    ,,,     ,,     ''    ,,,      ,,    '''     ,,,     ,,</text>
 
     <!-- Animated Seasonal Particles -->
     ${particleElements.join("\n    ")}
