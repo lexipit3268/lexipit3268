@@ -94,92 +94,92 @@
   <img src="./assets/images/title-projects.svg?v=6" alt="Featured Projects" />
 </div>
 
-<div align="left">
-  <a href="https://ctust.pages.dev/" target="_blank">
-    <img src="./assets/images/projects/project-ctust.svg" width="600" alt="CTU Student's Tools Preview" />
-  </a>
-  <p>
-    CTU Student's Tools — <a href="https://ctust.pages.dev/" target="_blank">Live Demo</a><br />
-    Academic utility platform for high school transcript &amp; V-SAT score conversion, major recommendations, and GPA tracking serving 3,000+ users with 1.1M+ Cloudflare requests.
-  </p>
-  <p>
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" width="24" height="24" alt="Vue.js" />&nbsp;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" width="24" height="24" alt="Vite" />&nbsp;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="24" height="24" alt="Tailwind CSS" />&nbsp;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="24" height="24" alt="Node.js" />&nbsp;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflare/cloudflare-original.svg" width="24" height="24" alt="Cloudflare" />
-  </p>
-</div>
-
-<br />
-
-<div align="left">
-  <a href="https://smart-recruitment-app.vercel.app/" target="_blank">
-    <img src="./assets/images/projects/project-smarthire.svg" width="600" alt="SmartHire Preview" />
-  </a>
-  <p>
-    SmartHire — <a href="https://smart-recruitment-app.vercel.app/" target="_blank">Live Demo</a> / <a href="https://github.com/SE-Project-CTU/smart-recruitment-app" target="_blank">Repo</a><br />
-    AI-powered recruitment and rich-text CV builder platform streamlining hiring workflows from CV creation and AI job matching to applicant tracking with RBAC and Google OAuth.
-  </p>
-  <p>
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="24" height="24" alt="React" />&nbsp;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="24" height="24" alt="TypeScript" />&nbsp;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" width="24" height="24" alt="ASP.NET Core" />&nbsp;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="24" height="24" alt="PostgreSQL" />&nbsp;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="24" height="24" alt="Docker" />
-  </p>
-</div>
-
-<br />
-
-<div align="left">
-  <a href="https://lexilibrary.pages.dev/" target="_blank">
-    <img src="./assets/images/projects/project-lexilibrary.svg" width="600" alt="LexiLibrary Preview" />
-  </a>
-  <p>
-    LexiLibrary — <a href="https://lexilibrary.pages.dev/" target="_blank">Live Demo</a> / <a href="https://github.com/lexipit3268/LexiLibrary" target="_blank">Repo</a><br />
-    Role-based library management system automating book catalog browsing, borrowing, and returning workflows with JWT authentication and MongoDB Atlas.
-  </p>
-  <p>
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" width="24" height="24" alt="Vue 3" />&nbsp;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="24" height="24" alt="Node.js" />&nbsp;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" width="24" height="24" alt="Express.js" />&nbsp;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="24" height="24" alt="MongoDB" />
-  </p>
-</div>
-
-<br />
-
-<div align="left">
-  <img src="./assets/images/projects/project-situ.svg" width="600" alt="Situ Preview" />
-  <p>
-    Situ — Freelance Project<br />
-    AI-powered mobile and web study companion for the National High School Exam featuring camera problem capture, page-level PDF citation highlighting, streaming AI chat, and study analytics.
-  </p>
-  <p>
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="24" height="24" alt="React Native" />&nbsp;
-    <img src="https://cdn.simpleicons.org/expo" width="24" height="24" alt="Expo" />&nbsp;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="24" height="24" alt="TypeScript" />&nbsp;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="24" height="24" alt="Tailwind CSS" />
-  </p>
-</div>
-
-<br />
-
-<div align="left">
-  <a href="https://github.com/d3nhatv0lam/CTU-Scheduler" target="_blank">
-    <img src="./assets/images/projects/project-scheduler.svg" width="600" alt="CTU Scheduler Preview" />
-  </a>
-  <p>
-    CTU Scheduler — <a href="https://github.com/d3nhatv0lam/CTU-Scheduler" target="_blank">Repo</a><br />
-    Open-source cross-platform desktop application built with Avalonia UI to help university students plan, manage, and optimize their weekly academic schedules.
-  </p>
-  <p>
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" width="24" height="24" alt=".NET" />&nbsp;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="24" height="24" alt="C#" />&nbsp;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="24" height="24" alt="Figma" />
-  </p>
-</div>
+<table width="100%">
+  <tr>
+    <td width="48%" valign="middle">
+      <a href="https://ctust.pages.dev/" target="_blank">
+        <img src="./assets/images/projects/project-ctust.svg" width="100%" alt="CTU Student's Tools Preview" />
+      </a>
+    </td>
+    <td width="52%" valign="top">
+      CTU Student's Tools — <a href="https://ctust.pages.dev/" target="_blank">Live Demo</a>
+      <br /><br />
+      Academic utility platform for score conversion, major recommendations, and GPA tracking (3,000+ users, 1.1M+ requests).
+      <br /><br />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" width="22" height="22" alt="Vue.js" />&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" width="22" height="22" alt="Vite" />&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="22" height="22" alt="Tailwind CSS" />&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="22" height="22" alt="Node.js" />&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflare/cloudflare-original.svg" width="22" height="22" alt="Cloudflare" />
+    </td>
+  </tr>
+  <tr>
+    <td width="48%" valign="middle">
+      <a href="https://smart-recruitment-app.vercel.app/" target="_blank">
+        <img src="./assets/images/projects/project-smarthire.svg" width="100%" alt="SmartHire Preview" />
+      </a>
+    </td>
+    <td width="52%" valign="top">
+      SmartHire — <a href="https://smart-recruitment-app.vercel.app/" target="_blank">Live Demo</a> / <a href="https://github.com/SE-Project-CTU/smart-recruitment-app" target="_blank">Repo</a>
+      <br /><br />
+      AI recruitment &amp; rich-text CV builder platform with AI job matching, RBAC, and Google OAuth.
+      <br /><br />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="22" height="22" alt="React" />&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="22" height="22" alt="TypeScript" />&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" width="22" height="22" alt="ASP.NET Core" />&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="22" height="22" alt="PostgreSQL" />&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="22" height="22" alt="Docker" />
+    </td>
+  </tr>
+  <tr>
+    <td width="48%" valign="middle">
+      <a href="https://lexilibrary.pages.dev/" target="_blank">
+        <img src="./assets/images/projects/project-lexilibrary.svg" width="100%" alt="LexiLibrary Preview" />
+      </a>
+    </td>
+    <td width="52%" valign="top">
+      LexiLibrary — <a href="https://lexilibrary.pages.dev/" target="_blank">Live Demo</a> / <a href="https://github.com/lexipit3268/LexiLibrary" target="_blank">Repo</a>
+      <br /><br />
+      Role-based library management system automating book borrowing and returning with JWT &amp; MongoDB Atlas.
+      <br /><br />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" width="22" height="22" alt="Vue 3" />&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="22" height="22" alt="Node.js" />&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" width="22" height="22" alt="Express.js" />&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="22" height="22" alt="MongoDB" />
+    </td>
+  </tr>
+  <tr>
+    <td width="48%" valign="middle">
+      <img src="./assets/images/projects/project-situ.svg" width="100%" alt="Situ Preview" />
+    </td>
+    <td width="52%" valign="top">
+      Situ — Freelance Project
+      <br /><br />
+      AI mobile &amp; web study companion with camera problem capture, PDF citations, and streaming AI chat.
+      <br /><br />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="22" height="22" alt="React Native" />&nbsp;
+      <img src="https://cdn.simpleicons.org/expo" width="22" height="22" alt="Expo" />&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="22" height="22" alt="TypeScript" />&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="22" height="22" alt="Tailwind CSS" />
+    </td>
+  </tr>
+  <tr>
+    <td width="48%" valign="middle">
+      <a href="https://github.com/d3nhatv0lam/CTU-Scheduler" target="_blank">
+        <img src="./assets/images/projects/project-scheduler.svg" width="100%" alt="CTU Scheduler Preview" />
+      </a>
+    </td>
+    <td width="52%" valign="top">
+      CTU Scheduler — <a href="https://github.com/d3nhatv0lam/CTU-Scheduler" target="_blank">Repo</a>
+      <br /><br />
+      Cross-platform desktop app built with Avalonia UI to plan and optimize university schedules.
+      <br /><br />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" width="22" height="22" alt=".NET" />&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="22" height="22" alt="C#" />&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="22" height="22" alt="Figma" />
+    </td>
+  </tr>
+</table>
 
 <p align="left">
   <a href="https://github.com/lexipit3268?tab=repositories">
