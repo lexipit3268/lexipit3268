@@ -15,9 +15,8 @@
   <img src="./assets/images/title-contact.svg?v=6" alt="Contact" />
 </div>
 
-- ✉️ Email: nguyenphuocloc3268@gmail.com
-- 📞 Phone: 0335434891
-- 📍 Location: Can Tho, Vietnam
+✉️ Email: nguyenphuocloc3268@gmail.com
+📍 Location: Can Tho, Vietnam
 
 <div align="left">
   <a href="https://lexipit3268.github.io" target="_blank">
