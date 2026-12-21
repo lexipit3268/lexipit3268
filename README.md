@@ -21,7 +21,7 @@
 
 <div align="left">
   <a href="https://lexipit3268.github.io" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-lexipit3268.github.io-0A3678?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-lexipit3268-0A3678?style=for-the-badge" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/nguyenloc3268/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-nguyenloc3268-0284C7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
