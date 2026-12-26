@@ -41,7 +41,7 @@
 </div>
 
 <p align="left">
-  Fullstack Developer specializing in React, Vue.js, Node.js, and ASP.NET Core, with hands-on experience building and deploying production-ready web, mobile, and AI-powered applications.
+  I am a Software Engineering student and Fullstack Developer focused on building reliable, user-centered products from architecture to production deployment. I combine strong software engineering fundamentals with modern AI workflows to turn ideas into maintainable web, mobile, and desktop applications.
 </p>
 
 <div align="left">
@@ -52,9 +52,10 @@
 
 <br />
 
-- Production Impact: Built and deployed CTU Student's Tools serving 3,000+ users with over 1.1M Cloudflare requests during peak admission periods
-- Core Expertise: Responsive UI/UX engineering, RESTful API design, JWT/OAuth authentication and RBAC, real-time WebSocket systems, and database architecture
-- Architecture & Practices: Clean Architecture, SOLID, MVC, MVVM, OOP, and CI/CD deployments on Cloudflare Pages, Vercel, Render, and Docker
+- Engineering Fundamentals: Grounded in Clean Architecture, SOLID principles, OOP, MVC/MVVM, RESTful API design, authentication/RBAC, and relational &amp; NoSQL database modeling.
+- AI-Driven Development &amp; Integration: I integrate AI both into my engineering workflow to accelerate delivery with standardized tooling, and directly into user-facing features such as streaming AI chat, PDF citation highlighting, and AI job matching.
+- Production-Focused Products: I care about real-world impact, performance, and clean UX — from shipping a live university utility platform serving 3,000+ users and 1.1M+ requests to building end-to-end web, mobile, and desktop apps.
+- Currently: Open to Fullstack / Frontend internship, fresher roles, and freelance web, mobile, or AI product collaborations.
 
 <br />
 
